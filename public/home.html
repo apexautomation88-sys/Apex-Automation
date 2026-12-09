@@ -189,7 +189,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-bet
 <section class="band" id="team"><div class="wrap">
   <div class="head"><h2>The people who build your agents.</h2><p>You work directly with the team that designs and builds your system. No account managers, no handoffs to an offshore shop.</p></div>
   <div class="team">
-    <article class="pc"><img class="av" src="team/brian.jpg" alt="Brian Leung" width="96" height="96"><div><h3>Brian Leung</h3><small>Founder</small><p>Runs strategy and client relationships. Brian leads every first call, maps where a business is losing time and leads, and owns the blueprint from kickoff to launch.</p><a href="https://www.linkedin.com/in/brian-leung-548797279">View LinkedIn →</a></div></article>
+    <article class="pc"><img class="av" src="team/brian.jpg" alt="Brian Leung" width="96" height="96"><div><h3>Brian Leung</h3><small>Founder</small><p>Runs strategy and client relationships. Brian leads every first call, maps where a business is losing time and leads, and owns the blueprint from kickoff to launch.</p><a href="https://www.linkedin.com/in/brianleungai">View LinkedIn →</a></div></article>
     <article class="pc"><img class="av" src="team/tim.jpg" alt="Tim Chao" width="96" height="96"><div><h3>Tim Chao</h3><small>Partner</small><p>Leads growth and partnerships. Tim works with clients on rollout and adoption, making sure each agent fits how the team works day to day and keeps paying off after launch.</p><a href="https://www.linkedin.com/in/tim-chao/">View LinkedIn →</a></div></article>
     <article class="pc"><img class="av" src="team/joe.jpg" alt="Joe Brennan" width="96" height="96"><div><h3>Joe Brennan</h3><small>CTO</small><p>Leads engineering. Joe architects the custom agents, backend integrations and data layer, and is responsible for security, reliability and the logging that keeps every agent accountable.</p><a href="https://www.linkedin.com/in/joebren/">View LinkedIn →</a></div></article>
   </div>
@@ -285,7 +285,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-bet
 
 <footer class="band" style="padding-block:32px"><div class="wrap">
   <div><b style="color:var(--ink)">Apex Automation</b><br>Custom AI agents, workflow automation, voice agents, chatbots, CRM and websites. Dallas–Fort Worth, serving clients nationwide.</div>
-  <div>apexautomation88@gmail.com<br>LinkedIn: <a href="https://www.linkedin.com/in/brian-leung-548797279">Brian</a> · <a href="https://www.linkedin.com/in/tim-chao/">Tim</a> · <a href="https://www.linkedin.com/in/joebren/">Joe</a><br>© 2026 Apex Automation. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></div>
+  <div>apexautomation88@gmail.com<br>LinkedIn: <a href="https://www.linkedin.com/in/brianleungai">Brian</a> · <a href="https://www.linkedin.com/in/tim-chao/">Tim</a> · <a href="https://www.linkedin.com/in/joebren/">Joe</a><br>© 2026 Apex Automation. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></div>
 </div></footer>
 
 <button id="chatBtn" type="button" aria-label="Open chat" onclick="toggleChat()"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 5h16v11H9l-5 4z" stroke-linejoin="round"/></svg><span class="dot"></span></button>
@@ -415,7 +415,7 @@ const N={
  tools(){bot('Almost certainly yes. If it has an API, a webhook, an inbox or even a spreadsheet export, we can connect to it. Tell us what you use on the call and we’ll confirm.',AFTER)},
  price(){bot('Every build is scoped on a free 30-minute call and quoted as one number, usually a setup fee plus a monthly plan.\n\nWe start with the one agent that pays back fastest and size it against what a hire would cost you.',[['Map my agents',()=>N.book()],['Estimate my lost revenue',()=>{toggleChat();location.hash='#calculator'}],['Main menu',()=>N.menu()]])},
  speed(){bot('On average, 2 to 8 weeks from the blueprint being approved, depending on how many agents and integrations are involved.\n\nYour team’s part is one kickoff call and a review before launch.',AFTER)},
- team(){bot(`Apex is run by three people:\n\n• <b>Brian Leung</b>, Founder: <a href="https://www.linkedin.com/in/brian-leung-548797279">LinkedIn</a>\n• <b>Tim Chao</b>, Partner: <a href="https://www.linkedin.com/in/tim-chao/">LinkedIn</a>\n• <b>Joe Brennan</b>, CTO: <a href="https://www.linkedin.com/in/joebren/">LinkedIn</a>`,AFTER)},
+ team(){bot(`Apex is run by three people:\n\n• <b>Brian Leung</b>, Founder: <a href="https://www.linkedin.com/in/brianleungai">LinkedIn</a>\n• <b>Tim Chao</b>, Partner: <a href="https://www.linkedin.com/in/tim-chao/">LinkedIn</a>\n• <b>Joe Brennan</b>, CTO: <a href="https://www.linkedin.com/in/joebren/">LinkedIn</a>`,AFTER)},
  human(){bot(`You can reach Brian directly at <b>${MAIL}</b>, or <a href="${CAL}" target="_blank" rel="noopener">pick a time on the calendar</a>.`,[['Main menu',()=>N.menu()]])},
  book(){bot('Let’s map your agents. First, what’s your name?');expect='name'},
  biz(){bot(`Nice to meet you, ${esc(lead.name)}. What kind of business do you run?`,[...BP.map(b=>b.k),'Something else'].map(x=>[x,()=>{lead.industry=x;N.pain()}]))},
